@@ -1,0 +1,18 @@
+- id: ifssni
+  name: yakumo
+  config:
+    pipeline:
+      build:
+        - tsc
+        - esbuild
+        - client
+      clean:
+        - tsc --clean
+- id: xl0w0u
+  name: yakumo-esbuild
+- id: jwsgxf
+  name: yakumo-tsc
+- id: 9ubdjl
+  name: '@koishijs/client/lib'
+- id: 73jq4x
+  name: yakumo/run

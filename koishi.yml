@@ -1,0 +1,128 @@
+plugins:
+  group:server:
+    server:s4f9en:
+      port: 5140
+      maxPort: 5149
+      host: 0.0.0.0
+    ~server-satori:76kffw: {}
+    ~server-temp:u4zxss: {}
+  group:basic:
+    ~admin:jczlw6: {}
+    ~bind:6toleq: {}
+    commands:gcd56u: {}
+    http:sye4nn: {}
+    ~inspect:fm5eod: {}
+    locales:183wlv: {}
+    proxy-agent:jt8v5m: {}
+    rate-limit:2dsnxd: {}
+    telemetry:qot3gt: {}
+  group:console:
+    actions:2c3526: {}
+    analytics:a1xm8c: {}
+    android:rtek3f:
+      $if: env.KOISHI_AGENT?.includes('Android')
+    auth:t03lnf:
+      admin:
+        username: dinghy
+        password: 320324ding
+    config:9lvw94: {}
+    console:dayzaj:
+      open: false
+    dataview:oz8rzf: {}
+    desktop:ulzgn8:
+      $if: env.KOISHI_AGENT?.includes('Desktop')
+    explorer:qqz1km: {}
+    logger:huih76: {}
+    insight:d1gdjc: {}
+    market:gc576a:
+      search:
+        endpoint: https://registry.koishi.t4wefan.pub/index.json
+    notifier:0oktk7: {}
+    oobe:ehnjqh: {}
+    sandbox:nwhlcw: {}
+    status:ceeq8v: {}
+    theme-vanilla:4exgp5: {}
+  group:storage:
+    ~database-mongo:1lb9mv:
+      database: koishi
+    ~database-mysql:4sb6ba:
+      database: koishi
+    ~database-postgres:cc0tqn:
+      database: koishi
+    database-sqlite:7083xs:
+      path: data/koishi.db
+    assets-local:nbpxe8: {}
+  group:adapter:
+    ~adapter-dingtalk:5xh36u: {}
+    ~adapter-discord:9yljbw: {}
+    ~adapter-kook:pgafxp: {}
+    ~adapter-lark:6ggj60: {}
+    ~adapter-line:c8f3ja: {}
+    ~adapter-mail:rzy83h: {}
+    ~adapter-matrix:yc9okh: {}
+    adapter-qq:7u5t8w:
+      id: '102693473'
+      secret: YNC2siYOE4ulcTKB2tldVNF7zrkdWPIB
+      token: U90JmAGs8zxLMWk6QmJemeNpSAkuiX6L
+      type: public
+      intents:
+        - GUILDS
+        - GUILD_MEMBERS
+        - GUILD_MESSAGE_REACTIONS
+        - DIRECT_MESSAGES
+        - OPEN_FORUMS_EVENT
+        - AUDIO_OR_LIVE_CHANNEL_MEMBER
+        - USER_MESSAGE
+        - INTERACTIONS
+        - MESSAGE_AUDIT
+        - AUDIO_ACTION
+        - PUBLIC_GUILD_MESSAGES
+    ~adapter-satori:6n48b5: {}
+    ~adapter-slack:0y1xef: {}
+    ~adapter-telegram:t1k83v: {}
+    ~adapter-wechat-official:qmyf0w: {}
+    ~adapter-wecom:f2uyqe: {}
+    ~adapter-whatsapp:bcwft2: {}
+    ~adapter-zulip:vymdgr: {}
+  group:develop:
+    $if: env.NODE_ENV === 'development'
+    hmr:n1rybj:
+      root: .
+  mjx-turn:ucdnfg: {}
+  blockly-null:83oryu: {}
+  trophies-earned:rfhu8b:
+    sName: '111'
+    ssrName: '222'
+    points1Prob: 68.45
+    points2Prob: 16
+    sGuaranteeCount: 180
+    points4Prob: 2
+    sProbStep: 0
+    ssrProb: 0.05
+    points8Prob: 1
+    sProb: 0.2
+    smallGuaranteeCount: 180
+  ~chatluna:mo2pg4:
+    defaultModel: openai-like/deepseek-ai/DeepSeek-V3
+    botNames:
+      - 德瑞博士
+    defaultPreset: 德瑞博士
+    allowPrivate: false
+    messageCount: 10
+    autoCreateRoomFromUser: true
+  ~chatluna-openai-like-adapter:k8ahfc:
+    apiKeys:
+      - - sk-hxvccnkxgcqhzeceppnpgfwvphhqzspiqohlkjyijyhpzlol
+        - https://api.siliconflow.cn/v1
+  tuneable-online:fvzsuu: {}
+  ~help:fzjurp: {}
+  dre-bot:1r81jl: {}
+  qq-tools:i5fcx9: {}
+  huodong:rwqfku: {}
+  '@shangxueink/qq-markdown-button:b14y4o':
+    markdown_id: '102693473_1755246441'
+    json_button_id: '102693473_1754979045'
+    type_switch: raw
+prefix:
+  - /
+  - null

@@ -1,0 +1,68 @@
+test
+{
+  "selfId": "12425864504333631115",
+  "platform": "qq",
+  "timestamp": 1745728609000,
+  "_type": "qq",
+  "_data": {
+    "op": 0,
+    "s": 29,
+    "t": "C2C_MESSAGE_CREATE",
+    "id": "C2C_MESSAGE_CREATE:yao8poyiwbrqf25yr28fyato7jvotqvastzjyy6lyop9aj4efkw9mumbbbskblks",
+    "d": {
+      "author": {
+        "id": "2D41C47B285E7DB313E19D2D80F74828",
+        "union_openid": "2D41C47B285E7DB313E19D2D80F74828",
+        "user_openid": "2D41C47B285E7DB313E19D2D80F74828"
+      },
+      "content": "getmyinfo",
+      "id": "ROBOT1.0_fvis-s7BYHmoALkPAwO8D0LJ8Hu7nfOCR.En-mhXu0D35pPN0arLtA.sFQ0mbzZABvKef2S.vd.M.Z--CICTeA!!",
+      "message_scene": {
+        "callback_data": "",
+        "source": "default"
+      },
+      "timestamp": "2025-04-27T12:36:49+08:00"
+    }
+  },
+  "type": "message-created",
+  "channel": {
+    "type": 1,
+    "id": "2D41C47B285E7DB313E19D2D80F74828"
+  },
+  "message": {
+    "id": "ROBOT1.0_fvis-s7BYHmoALkPAwO8D0LJ8Hu7nfOCR.En-mhXu0D35pPN0arLtA.sFQ0mbzZABvKef2S.vd.M.Z--CICTeA!!",
+    "content": "getmyinfo"
+  },
+  "user": {
+    "id": "2D41C47B285E7DB313E19D2D80F74828",
+    "avatar": "https://q.qlogo.cn/qqapp/102693473/2D41C47B285E7DB313E19D2D80F74828/640"
+  },
+  "sn": 115,
+  "login": {
+    "sn": 1,
+    "platform": "qq",
+    "selfId": "12425864504333631115",
+    "status": 1,
+    "hidden": false,
+    "features": [
+      "message.create",
+      "message.delete",
+      "upload.create",
+      "login.get",
+      "user.channel.create"
+    ],
+    "user": {
+      "id": "12425864504333631115",
+      "name": "德瑞博士",
+      "isBot": true,
+      "avatar": "http://thirdqq.qlogo.cn/g?b=oidb&k=pWQJgMIib3C2W7BJMw43cgg&kti=aA2liwwBHsE&s=0&t=1745554853",
+      "username": "德瑞博士",
+      "union_openid": "5D1A6981EC233C55C262DB5B0CAC786B",
+      "union_user_account": "",
+      "share_url": "https://qun.qq.com/qunpro/robot/qunshare?robot_uin=3889603590&robot_appid=102693473&biz_type=0",
+      "welcome_msg": "您好！我是德瑞博士 Dr Dre，我可以提供本群内机器人状态、绑定您的PSN账户、查询奖杯、查询游戏内每日轮换内容等功能！"
+    },
+    "adapter": "qq"
+  },
+  "id": 115
+}
