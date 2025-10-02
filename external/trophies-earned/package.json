@@ -1,0 +1,26 @@
+{
+  "name": "koishi-plugin-trophies-earned",
+  "description": "获取PSN奖杯",
+  "version": "0.0.1",
+  "main": "lib/index.js",
+  "typings": "lib/index.d.ts",
+  "files": [
+    "lib",
+    "dist"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "chatbot",
+    "koishi",
+    "plugin"
+  ],
+  "peerDependencies": {
+    "koishi": "^4.18.7"
+  },
+  "dependencies": {
+    "axios": "^1.9.0",
+    "mysql2": "^3.14.0",
+    "psn-api": "^2.11.2",
+    "sharp": "^0.34.1"
+  }
+}

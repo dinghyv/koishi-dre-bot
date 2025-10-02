@@ -1,0 +1,71 @@
+{
+  "selfId": "12425864504333631115",
+  "platform": "qq",
+  "timestamp": 1756101439000,
+  "_type": "qq",
+  "_data": {
+    "op": 0,
+    "s": 10,
+    "t": "GROUP_AT_MESSAGE_CREATE",
+    "id": "GROUP_AT_MESSAGE_CREATE:xnnbuanzrgkbmbusxmoc8qsewcer6tzaj3knpxqkgxwpynhysl6q6ws849",
+    "d": {
+      "author": {
+        "id": "2D41C47B285E7DB313E19D2D80F74828",
+        "member_openid": "2D41C47B285E7DB313E19D2D80F74828",
+        "union_openid": "2D41C47B285E7DB313E19D2D80F74828"
+      },
+      "content": " /签到 ",
+      "group_id": "DB9E5E99B4C039D88176AE24ADA202F3",
+      "group_openid": "DB9E5E99B4C039D88176AE24ADA202F3",
+      "id": "ROBOT1.0_--xNnbUANZrgKbm-b.U.s1CiqK0rjW5-3CftC.GDNUKm-LbjY07hvTyDfCfXVcIgJQlW6EGkXx-0SFMk9YdUI4GSe9VzxI9PlFUVwGVNFzQ!",
+      "message_scene": {
+        "source": "default"
+      },
+      "timestamp": "2025-08-25T13:57:19+08:00"
+    }
+  },
+  "type": "message-created",
+  "channel": {
+    "type": 0,
+    "id": "DB9E5E99B4C039D88176AE24ADA202F3"
+  },
+  "message": {
+    "id": "ROBOT1.0_--xNnbUANZrgKbm-b.U.s1CiqK0rjW5-3CftC.GDNUKm-LbjY07hvTyDfCfXVcIgJQlW6EGkXx-0SFMk9YdUI4GSe9VzxI9PlFUVwGVNFzQ!",
+    "content": "<at id=\"12425864504333631115\"/> /签到 "
+  },
+  "guild": {
+    "id": "DB9E5E99B4C039D88176AE24ADA202F3"
+  },
+  "user": {
+    "id": "2D41C47B285E7DB313E19D2D80F74828",
+    "avatar": "https://q.qlogo.cn/qqapp/102693473/2D41C47B285E7DB313E19D2D80F74828/640"
+  },
+  "sn": 39,
+  "login": {
+    "sn": 1,
+    "platform": "qq",
+    "selfId": "12425864504333631115",
+    "status": 1,
+    "hidden": false,
+    "features": [
+      "message.create",
+      "message.delete",
+      "upload.create",
+      "login.get",
+      "user.channel.create"
+    ],
+    "user": {
+      "id": "12425864504333631115",
+      "name": "德瑞博士",
+      "isBot": true,
+      "avatar": "http://thirdqq.qlogo.cn/g?b=oidb&k=5BkQNtMX3TR6N1d6AcAriaA&kti=aKv6LQwBHsA&s=0&t=1755656388",
+      "username": "德瑞博士",
+      "union_openid": "5D1A6981EC233C55C262DB5B0CAC786B",
+      "union_user_account": "",
+      "share_url": "https://qun.qq.com/qunpro/robot/qunshare?robot_uin=3889603590&robot_appid=102693473&biz_type=0",
+      "welcome_msg": "您好！我是德瑞博士 Dr Dre，我可以提供本群内机器人状态、绑定您的PSN账户、查询奖杯、查询游戏内每日轮换内容等功能！"
+    },
+    "adapter": "qq"
+  },
+  "id": 39
+}
